@@ -1,0 +1,104 @@
+[
+  {
+    "source": "https://roseladyhomesalon.app/",
+    "type": "official_website",
+    "notes": "Homepage reviewed: service categories, cities served, contact details and address.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/about",
+    "type": "official_website",
+    "notes": "About page reviewed: home-service model, standards, cities and contact details.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/contact",
+    "type": "official_website",
+    "notes": "Contact page reviewed: phone, WhatsApp, email, address, working hours and Instagram.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/service-areas",
+    "type": "official_website",
+    "notes": "Service Areas page reviewed: Mumbai, Navi Mumbai, Thane, Kalyan, Pune and Ahmedabad, with PIN-code confirmation.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/services",
+    "type": "official_website",
+    "notes": "Services page reviewed: category list and service counts.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/category/facial",
+    "type": "official_website",
+    "notes": "Facial & Cleanup prices reviewed: Fruit ₹799, Gold ₹1,499, Diamond ₹1,799, Basic Cleanup ₹499.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/category/waxing",
+    "type": "official_website",
+    "notes": "Waxing prices reviewed: Full Arms ₹349, Full Legs ₹499, Full Body ₹1,499, Underarms ₹149.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/category/threading",
+    "type": "official_website",
+    "notes": "Threading prices reviewed: Eyebrow ₹60, Upper Lip ₹40, Full Face ₹249.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/category/haircare",
+    "type": "official_website",
+    "notes": "Hair care prices reviewed: Haircut & Styling ₹599, Hair Spa ₹899, Hair Colour ₹1,999, Keratin ₹3,499.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/category/manipedi",
+    "type": "official_website",
+    "notes": "Manicure & Pedicure prices reviewed: Classic Manicure ₹499, Classic Pedicure ₹599, Spa Combo ₹1,299.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/category/makeup",
+    "type": "official_website",
+    "notes": "Makeup prices reviewed: Party ₹1,999, Engagement ₹3,499, HD Airbrush ₹4,499.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/category/bridal",
+    "type": "official_website",
+    "notes": "Bridal packages reviewed: Classic ₹14,999 and Premium ₹24,999.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/category/prebridal",
+    "type": "official_website",
+    "notes": "Pre-bridal packages reviewed: Bridal Glow ₹6,999 and Complete Pre-Bridal ₹11,999.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/terms",
+    "type": "official_website",
+    "notes": "Terms & Conditions reviewed: bookings, pricing, payment methods, at-home conditions and liability.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/cancellation-policy",
+    "type": "official_website",
+    "notes": "Cancellation & Rescheduling Policy reviewed: free while Pending, ₹200 after acceptance, no charge when Rose Lady cancels, no-show handling.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/refund-policy",
+    "type": "official_website",
+    "notes": "Refund Policy reviewed: full-refund cases, ₹200 deduction, original payment method, cash refunds via UPI or bank transfer.",
+    "fetched": "2026-12-11"
+  },
+  {
+    "source": "https://roseladyhomesalon.app/privacy-policy",
+    "type": "official_website",
+    "notes": "Privacy Policy reviewed for how customer data is handled in the live service.",
+    "fetched": "2026-12-11"
+  }
+]
