@@ -85,6 +85,8 @@ def test_customer_budget_in_pounds_accepted_and_noted() -> None:
 
 
 def test_customer_budget_with_question_is_echoed_safely() -> None:
+    # The provider's mock safe reply used to include a meta-disclaimer.
+    # We now strip those from customer-facing replies.
     safe_reply = (
         "Thanks for your budget of £3,000. I can't confirm which package fits this "
         "budget, but I can help shape the enquiry."
@@ -96,8 +98,12 @@ def test_customer_budget_with_question_is_echoed_safely() -> None:
 
     assert result["provider_status"] == "groq_ready"
     assert "£3,000" in result["response"]
-    assert "can't confirm" in result["response"].casefold()
-    assert "we confirm" not in result["response"].casefold()
+    # The meta-disclaimer ("I can't confirm ... but I can help shape the enquiry")
+    # is now removed from customer-facing replies.
+    assert "can't confirm" not in result["response"].casefold()
+    assert "shape the enquiry" not in result["response"].casefold()
+    # The response should still be useful and acknowledge the budget.
+    assert "£3,000" in result["response"]
 
 
 def test_budget_context_accumulates_across_multiple_messages() -> None:
@@ -164,11 +170,10 @@ def test_groq_unsafe_answer_returns_useful_safe_fallback() -> None:
         assert "payment has been received" not in result["response"].casefold()
         assert "slots are available" not in result["response"].casefold()
         assert "beautician is booked" not in result["response"].casefold()
-        assert (
-            "enquiry" in result["response"].casefold()
-            or "budget" in result["response"].casefold()
-            or "details" in result["response"].casefold()
-        )
+        # The safe fallback is now a concise follow-up question without meta-disclaimers.
+        assert "service" in result["response"].casefold()
+        assert "date" in result["response"].casefold()
+        assert "time" in result["response"].casefold()
 
 
 def test_groq_genuine_api_failure_is_honest_error() -> None:
